@@ -1,0 +1,22 @@
+# src/config.py
+
+# 画面設定
+SCREEN_W = 256
+SCREEN_H = 256
+FPS = 60
+
+# 物理設定
+GRAVITY = 0.15
+AIR_RESISTANCE = 0.99
+BOUNCE_EFFICACY = 1.2
+
+# ゲームプレイ設定
+SPAWN_INTERVAL_BASE = 300
+HAND_RADIUS = 20
+EGG_RADIUS = 6
+
+# 色定義 (Pyxelのカラーパレット番号)
+COL_BG = 12
+COL_EGG = 7
+COL_HAND = 14
+COL_TEXT = 7
